@@ -1,6 +1,6 @@
 export type ThemeName = 'xerox';
 
-export type ProjectStatus = 'live' | 'wip' | 'experiment' | 'dead';
+export type ProjectStatus = 'live' | 'wip' | 'experiment' | 'dead' | 'archived';
 
 export interface Project {
   id: string;

@@ -68,6 +68,7 @@ const STATUS_LABEL: Record<Project['status'], string> = {
   wip: 'WIP',
   experiment: 'EXPERIMENT',
   dead: 'DEAD',
+  archived: 'ARCHIVED',
 };
 
 const STATUS_CLASS: Record<Project['status'], string> = {
@@ -75,6 +76,7 @@ const STATUS_CLASS: Record<Project['status'], string> = {
   wip: 'st-exp',
   experiment: 'st-exp',
   dead: 'st-dead',
+  archived: 'st-dead',
 };
 
 const KONAMI = [

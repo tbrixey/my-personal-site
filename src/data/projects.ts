@@ -48,8 +48,8 @@ export const projects: Project[] = [
     title: 'Riftbound Assistant',
     year: 2026,
     description:
-      'Riftbound Assistant is an iOS app that is an AI assistant for the Riftbound TCG. I build context using the rules and cards of the game to help users learn the game and make decisions.',
-    status: 'live',
+      'Riftbound Assistant is an iOS app that is an AI assistant for the Riftbound TCG. I build context using the rules and cards of the game to help users learn the game and make decisions. I am no longer actively working on this project.',
+    status: 'archived',
     tags: [
       'typescript',
       'React',

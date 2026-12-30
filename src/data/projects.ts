@@ -2,6 +2,16 @@ import type { Project } from '../types';
 
 export const projects: Project[] = [
   {
+    id: 'Partyphase',
+    title: 'Partyphase',
+    year: 2026,
+    description: 'Partyphase is a Clientelity product.',
+    status: 'live',
+    tags: ['typescript', 'React', 'PostgreSQL', 'Tailwind', 'Hono.js'],
+    url: 'https://partyphase.clientelity.com',
+    company: 'Clientelity',
+  },
+  {
     id: 'Clientelity Scheduling',
     title: 'Clientelity Scheduling',
     year: 2026,
